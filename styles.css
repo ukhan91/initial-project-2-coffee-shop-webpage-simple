@@ -1,0 +1,111 @@
+/* Custom CSS for DELICIACINO Coffee Shop */
+
+:root {
+    --brown: #8B4513;
+    --orange: #FF8C00;
+    --light-green: #90EE90;
+    --cream: #FFF8DC;
+    --dark-brown: #654321;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+}
+
+.bg-brown {
+    background-color: var(--brown) !important;
+}
+
+.bg-orange {
+    background-color: var(--orange) !important;
+}
+
+.bg-light-green {
+    background-color: var(--light-green) !important;
+}
+
+.bg-cream {
+    background-color: var(--cream) !important;
+}
+
+.text-brown {
+    color: var(--brown) !important;
+}
+
+.btn-orange {
+    background-color: var(--orange);
+    border-color: var(--orange);
+    color: white;
+}
+
+.btn-orange:hover {
+    background-color: var(--dark-brown);
+    border-color: var(--dark-brown);
+}
+
+/* Custom Order Now button in hero section */
+.custom-order-btn {
+    background: linear-gradient(45deg, #ff7e5f, #feb47b);
+    border: none;
+    box-shadow: 0 4px 15px rgba(255, 126, 95, 0.6);
+    color: white;
+    font-weight: 600;
+    transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+.custom-order-btn:hover {
+    background: linear-gradient(45deg, #feb47b, #ff7e5f);
+    box-shadow: 0 6px 20px rgba(255, 126, 95, 0.8);
+    color: white;
+}
+
+.hero-section {
+    min-height: 80vh;
+    background: linear-gradient(135deg, var(--orange) 0%, var(--brown) 100%);
+}
+
+.card {
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    color: var(--cream) !important;
+}
+
+.nav-link {
+    color: var(--cream) !important;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: var(--orange) !important;
+}
+
+.badge {
+    font-size: 0.9rem;
+}
+
+footer {
+    margin-top: auto;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .hero-section {
+        min-height: 60vh;
+    }
+    
+    .display-4 {
+        font-size: 2.5rem;
+    }
+    
+    .lead {
+        font-size: 1.1rem;
+    }
+}
